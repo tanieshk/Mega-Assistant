@@ -6,11 +6,15 @@
 
 📖 Description
 ---------------
-The Voice Assistant Project is a cutting-edge, Python-based application designed to provide users with a seamless and intuitive voice-powered experience. This project leverages the capabilities of speech recognition and text-to-speech synthesis to create a virtual assistant that can perform various tasks, such as voice commands, text reading, and more. With its robust architecture and user-friendly interface, this project aims to revolutionize the way we interact with technology.
+The Voice Assistant Project is a Python-based Windows desktop voice assistant designed to provide users with a seamless and intuitive voice-powered experience. Built specifically for Windows operating systems, the assistant enables users to interact with their computer using natural voice commands, making everyday tasks faster and more convenient.
 
-The Voice Assistant Project is built on top of a robust tech stack, incorporating popular libraries and frameworks such as `pyttsx3` for text-to-speech synthesis, `speech_recognition` for speech recognition, and `customtkinter` for the graphical user interface. The project's codebase is well-organized, modular, and easy to maintain, making it an ideal starting point for developers looking to contribute or build upon the existing functionality.
+The project leverages speech recognition and text-to-speech technologies to create a virtual assistant capable of performing various actions such as responding to voice commands, reading text aloud, launching applications, and automating common tasks. With its user-friendly graphical interface and modular architecture, the assistant offers an efficient and interactive way to control a Windows system.
 
-One of the key features of the Voice Assistant Project is its ability to learn and adapt to user behavior. By utilizing machine learning algorithms and natural language processing techniques, the project can improve its accuracy and responsiveness over time, providing a more personalized experience for users. Whether you're looking to create a virtual assistant for personal use or integrate voice-powered technology into your existing applications, the Voice Assistant Project is an excellent choice.
+The Voice Assistant Project is built using popular Python libraries and frameworks including `pyttsx3` for text-to-speech synthesis, `speech_recognition` for voice input processing, and `customtkinter` for the graphical user interface. The codebase is organized and extensible, making it suitable for further development and customization.
+
+Designed as a local assistant, the application runs directly on the user's machine, providing quick response times and reducing dependency on cloud-based services. The project also incorporates intelligent command processing and can be extended with machine learning and natural language processing capabilities to improve accuracy, personalization, and user experience over time.
+
+Whether used as a personal desktop assistant, a learning project, or a foundation for more advanced AI-powered systems, the Voice Assistant Project demonstrates the practical application of voice technology and automation on Windows platforms.
 
 ✨ Features
 -----------
@@ -97,7 +101,11 @@ The Voice Assistant Project provides an API for integrating with external servic
 
 👤 Author
 ---------
-The Voice Assistant Project was created by Sahil Yadav, a developer and researcher with a passion for voice-powered technology and artificial intelligence.
+**Tanieshk Yadav**  
+AI/ML Engineer | Generative AI Enthusiast
+
+- GitHub: https://github.com/tanieshk
+- LinkedIn: https://www.linkedin.com/in/tanieshk-yadav/
 
 📝 License
 ----------
